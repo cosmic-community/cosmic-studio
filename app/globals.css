@@ -1,0 +1,108 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background: #000;
+  color: #fafafa;
+  font-family: 'Inter', system-ui, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+.gradient-text {
+  background: linear-gradient(to right, #fafafa, #a1a1aa);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+  color: transparent;
+}
+
+.gradient-border {
+  position: relative;
+  background: linear-gradient(#000, #000) padding-box,
+              linear-gradient(135deg, rgba(255,255,255,0.1), rgba(255,255,255,0.02)) border-box;
+  border: 1px solid transparent;
+}
+
+.glass {
+  background: rgba(0, 0, 0, 0.6);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+}
+
+.prose-invert-custom {
+  color: #e4e4e7;
+}
+
+.prose-invert-custom h1,
+.prose-invert-custom h2,
+.prose-invert-custom h3,
+.prose-invert-custom h4 {
+  color: #fafafa;
+  font-weight: 600;
+}
+
+.prose-invert-custom h2 {
+  font-size: 1.875rem;
+  margin-top: 2rem;
+  margin-bottom: 1rem;
+}
+
+.prose-invert-custom h3 {
+  font-size: 1.5rem;
+  margin-top: 1.5rem;
+  margin-bottom: 0.75rem;
+}
+
+.prose-invert-custom p {
+  line-height: 1.75;
+  margin-bottom: 1.25rem;
+  color: #d4d4d8;
+}
+
+.prose-invert-custom a {
+  color: #fafafa;
+  text-decoration: underline;
+}
+
+.prose-invert-custom strong {
+  color: #fafafa;
+}
+
+.prose-invert-custom ul,
+.prose-invert-custom ol {
+  margin-left: 1.5rem;
+  margin-bottom: 1.25rem;
+  color: #d4d4d8;
+}
+
+.prose-invert-custom li {
+  margin-bottom: 0.5rem;
+  line-height: 1.75;
+}
+
+.prose-invert-custom code {
+  background: #171717;
+  padding: 0.125rem 0.375rem;
+  border-radius: 0.25rem;
+  font-size: 0.875rem;
+  color: #fafafa;
+}
+
+.noise-bg {
+  position: relative;
+}
+
+.noise-bg::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background-image: radial-gradient(circle at 50% 0%, rgba(255,255,255,0.1), transparent 50%);
+  pointer-events: none;
+  z-index: 0;
+}
